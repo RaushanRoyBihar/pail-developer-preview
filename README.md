@@ -56,6 +56,37 @@ The browser demo uses synthetic records. It does not contain or expose the
 private grammar rules, relation policy, acoustic research, indexes, or learned
 state.
 
+## Ask your team to test one real failure mode
+
+Do not begin with a large confidential upload. Ask a colleague for a sanitized
+or synthetic evaluation containing:
+
+1. two related sources, such as transactions plus CRM or incidents plus logs;
+2. ten questions with known answers;
+3. at least two planted conflicts and two questions with no answer; and
+4. one acceptance rule, such as "never release the wrong customer or order."
+
+Suggested message:
+
+> I am testing a local AI evidence checker. Can you provide a sanitized two-file
+> workflow, ten questions with known answers, and two cases where the system
+> should refuse? We want to measure wrong record joins, visible conflicts, and
+> unsupported answers before an LLM is called.
+
+## Offline-device boundary
+
+- **Single offline site:** suitable for a controlled pilot on a local Linux,
+  macOS, or Windows gateway. An LLM is optional.
+- **Several independent sites:** one isolated runtime can operate per site, and
+  bounded signed capsules can be transferred manually.
+- **Managed device fleet:** remote enrollment, device certificates, automated
+  synchronization, policy rollout, telemetry, and over-the-air updates are not
+  included in this public prototype.
+
+For POS evaluation, the safest current shape is terminal events flowing into a
+local store gateway that runs the protected PAIL runtime. The Python package is
+not an Android EDC application and has no payment-device certification.
+
 ## Public developer boundary
 
 This repository contains:
