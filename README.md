@@ -56,6 +56,21 @@ The browser demo uses synthetic records. It does not contain or expose the
 private grammar rules, relation policy, acoustic research, indexes, or learned
 state.
 
+## Public trial boundary
+
+The 2.0 contract also defines a signed, ten-query workspace for sanitized files:
+
+- seven-day account lifetime;
+- one to five files and 5 MB total upload;
+- one tenant-owned corpus with a 24-hour maximum lifetime;
+- explicit deletion and bounded run history; and
+- generation only after the protected runtime releases verified evidence.
+
+The live workspace reports each dependency separately. Upload remains disabled
+until email sign-in and the separately hosted protected runtime are connected;
+the synthetic browser lab remains available without sign-in. See the
+[2.0 API contract](docs/API.md) for exact routes and decisions.
+
 ## Ask your team to test one real failure mode
 
 Do not begin with a large confidential upload. Ask a colleague for a sanitized
@@ -139,7 +154,9 @@ else:
 
 JavaScript users can start with [`clients/js/pail-client.mjs`](clients/js/pail-client.mjs).
 See the [API contract](docs/API.md), [architecture](docs/ARCHITECTURE.md),
-[claim boundary](docs/CLAIM_BOUNDARY.md), and [SutraFlow preview](docs/SUTRAFLOW.md).
+[claim boundary](docs/CLAIM_BOUNDARY.md), [pitch brief](docs/PITCH_BRIEF.md),
+[reviewer-access guide](docs/REVIEWER_ACCESS.md), and
+[SutraFlow preview](docs/SUTRAFLOW.md).
 
 ## Status and contact
 
